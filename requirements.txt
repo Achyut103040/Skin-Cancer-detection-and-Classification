@@ -1,0 +1,9 @@
+# Requirements for Skin Cancer Detection and Classification
+
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+keras
+opencv-python
